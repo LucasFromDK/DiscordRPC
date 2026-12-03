@@ -48,9 +48,9 @@ async function setActivity() {
         state: `${stateText}`,
         startTimestamp: startTime,
         largeImageKey: `${largeImageKey}`, //If you want a gif as the largeImage, replace largeImageKey with the gif link in dynamicImages.json, same goes for smallImageKey.
-        largeImageText: `${largeImageText}`,
+        //largeImageText: `${largeImageText}`,
         smallImageKey: `${smallImageKey}`,
-        smallImageText: `${smallImageText}`,
+        //smallImageText: `${smallImageText}`,
         instance: false,
         buttons: [
             {
@@ -59,7 +59,7 @@ async function setActivity() {
             },
             {
                 label: "My Website",
-                url: "https://lucasfromdk.github.io/"
+                url: "https://lucasfromdk.me/"
             }
         ]
     });
